@@ -99,3 +99,38 @@ Client runs on `http://localhost:5173`.
 2. **Conflict Checking:** Date overlap logic ignores cancelled reservations, freeing up slots immediately upon cancellation.
 3. **Payment Security:** Payments are never assumed successful unless verified by the backend server using cryptographic HMAC signatures.
 4. **Environment Isolation:** All sensitive keys (Gemini, ImageKit, Razorpay, MongoDB) are strictly kept on the server and never exposed to client code.
+
+---
+
+## 🚀 Extended API Modules & Utilities
+
+20 additional Express route modules, 16 Mongoose schemas, 20 pure backend utilities, 6 middleware modules, client helper utilities, and automated `node:test` suites have been added:
+
+| Prefix | Capabilities |
+|---|---|
+| `/api/coupons` | List, create, apply, and delete promo coupons (with built-in presets) |
+| `/api/wishlist` | Save, list, and remove favorite cars per user |
+| `/api/notifications` | Persistent user alert feed, mark-read, read-all, delete |
+| `/api/maintenance` | Fleet service scheduling, status tracking, and cost totals |
+| `/api/support` | Threaded customer support tickets |
+| `/api/inspections` | Pre-pickup and post-return vehicle inspection reports |
+| `/api/damage` | Post-trip damage claim logging and review status |
+| `/api/referrals` | Referral code generation and validation |
+| `/api/hubs` | Pickup hubs directory and nearest-hub Haversine lookup |
+| `/api/faqs` | Published FAQs with category filter and helpfulness counter |
+| `/api/documents` | Vehicle RC, insurance, PUC tracking & expiring-soon alerts |
+| `/api/loyalty` | Points balance, tier progress, and redemption preview |
+| `/api/newsletter` | Subscribe, unsubscribe, and admin subscriber list |
+| `/api/audit` | Immutable audit log feed and action summary |
+| `/api/analytics` | Platform overview, category breakdown, and booking status metrics |
+| `/api/pricing` | Quote builder, insurance plans, refund/late-fee/fuel/ETA calculators |
+| `/api/discovery` | Faceted car search, side-by-side comparison, and review insights |
+| `/api/invoices` | GST-ready structured booking invoice generator |
+| `/api/export` | Downloadable CSV exports for bookings and fleet |
+| `/api/system` | Health check and admin runtime diagnostics |
+
+### Running Backend Unit Tests
+```bash
+cd server
+npm test
+```
